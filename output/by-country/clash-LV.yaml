@@ -14,21 +14,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 87.82.206.6
 - name: 🇱🇻 LV 02 - xiaohe
-  type: vless
-  server: 31.56.197.165
-  port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: shazam.wbciran.com
-  network: ws
-  ws-opts:
-    path: /usiHjIz
-    headers:
-      Host: shazam.wbciran.com
+  servername: None
 - name: 🇱🇻 LV 03 - xiaohe
   type: vmess
   server: 87.82.206.8
@@ -42,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇱🇻 LV 04 - xiaohe
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -53,8 +50,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇱🇻 LV 05 - xiaohe
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -63,20 +60,23 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇱🇻 LV 06 - xiaohe
-  type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 31.56.197.165
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.6
+  servername: shazam.wbciran.com
+  network: ws
+  ws-opts:
+    path: /usiHjIz
+    headers:
+      Host: shazam.wbciran.com
 - name: 🇱🇻 LV 07 - xiaohe
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
